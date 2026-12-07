@@ -5,9 +5,9 @@ go 1.26.6
 require (
 	github.com/exoscale/egoscale/v3 v3.1.38
 	github.com/stretchr/testify v1.11.1
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
+	k8s.io/client-go v0.37.3
 )
 
 require (
