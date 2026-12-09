@@ -22,7 +22,7 @@ jobs:
 
       - run: make go.mk
 
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: 'go.mod'
 
@@ -43,6 +43,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: make go.mk
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
       - name: Build Docker image
         run: make docker
