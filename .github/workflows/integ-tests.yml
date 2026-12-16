@@ -6,6 +6,7 @@ on:
 
 concurrency:
   group: csi-pr-integ-test
+  queue: max # prevent new e2e test to cancel old one.
 
 jobs:
   integ-tests:
